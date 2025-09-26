@@ -1,0 +1,56 @@
+.screen {
+  background-color: #ffffff;
+  min-height: 1080px;
+  min-width: 1920px;
+  position: relative;
+  width: 100%;
+}
+.screen .UI {
+  background-color: #3071ea;
+  height: 1080px;
+  left: 0;
+  position: absolute;
+  top: 0;
+  width: 1920px;
+}
+.screen .rectangle {
+  background-color: #e8e8e8;
+  border: 1px solid;
+  border-color: #000000;
+  height: 1021px;
+  left: 290px;
+  position: absolute;
+  top: 60px;
+  width: 1631px;
+}
+.screen .div {
+  background-color: #ffffff;
+  border: 1px solid;
+  border-color: #000000;
+  height: 1021px;
+  left: -1px;
+  position: absolute;
+  top: 60px;
+  width: 293px;
+}
+.screen .rectangle-2 {
+  background-color: #ffffff;
+  border: 1px solid;
+  border-color: #000000;
+  height: 1021px;
+  left: 1668px;
+  position: absolute;
+  top: 60px;
+  width: 253px;
+}
+.screen .rectangle-3 {
+  background-color: #ffffff;
+  border: 1px solid;
+  border-color: #000000;
+  height: 76px;
+  left: 290px;
+  position: absolute;
+  top: 60px;
+  width: 1380px;
+}
+/* 이하 생략 가능: 필요 시 전체 CSS를 이 파일에 유지 */
